@@ -1,0 +1,24 @@
+2026-04-16 20:34:28,592 - DEBUG - App started at 2026-04-16 20:34:28.591936
+2026-04-16 20:34:28,592 - INFO - student detail added 
+2026-04-16 20:34:28,592 - WARNING - student not found
+2026-04-16 20:34:28,592 - ERROR - detail not found
+2026-04-16 20:34:28,593 - CRITICAL - file crash
+2026-04-16 20:34:28,593 - DEBUG - app shut down
+2026-04-16 20:34:54,289 - DEBUG - App started at 2026-04-16 20:34:54.289042
+2026-04-16 20:34:54,289 - INFO - student detail added 
+2026-04-16 20:34:54,289 - WARNING - student not found
+2026-04-16 20:34:54,290 - ERROR - detail not found
+2026-04-16 20:34:54,290 - CRITICAL - file crash
+2026-04-16 20:34:54,291 - DEBUG - app shut down
+2026-04-16 20:36:29,271 - DEBUG - App started at 2026-04-16 20:36:29.271385
+2026-04-16 20:36:29,271 - INFO - student detail added 
+2026-04-16 20:36:29,271 - WARNING - student not found
+2026-04-16 20:36:29,271 - ERROR - detail not found
+2026-04-16 20:36:29,272 - CRITICAL - file crash
+2026-04-16 20:36:29,272 - DEBUG - app shut down
+2026-04-16 20:37:12,441 - DEBUG - App started at 2026-04-16 20:37:12.441526
+2026-04-16 20:37:12,442 - INFO - student detail added 
+2026-04-16 20:37:12,442 - WARNING - student not found
+2026-04-16 20:37:12,442 - ERROR - detail not found
+2026-04-16 20:37:12,442 - CRITICAL - file crash
+2026-04-16 20:37:12,442 - DEBUG - app shut down
